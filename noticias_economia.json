@@ -1,37 +1,37 @@
 [
   {
     "uid": "economia-001",
-    "updateDate": "2026-12-07T19:34:10.0Z",
+    "updateDate": "2026-12-07T19:41:42.0Z",
+    "titleText": "Economía",
+    "mainText": "Economía. Jóvenes lideran salidas del sistema financiero, ¿qué está pasando con nuevos bancarizados?. La Superintendencia define una salida del sistema como la ausencia de deuda registrada durante más de 12 meses consecutivos. Cuando se prolonga, puede limitar las posibilidades de acceder nuevamente al crédito formal.",
+    "redirectionUrl": "https://gestion.pe/tu-dinero/jovenes-concentran-salidas-del-sistema-financiero-que-esta-pasando-con-nuevos-bancarizados-noticia/"
+  },
+  {
+    "uid": "economia-002",
+    "updateDate": "2026-12-07T19:41:42.0Z",
     "titleText": "Economía",
     "mainText": "Economía. Confemin anuncia movilización nacional indefinida desde el 8 de diciembre contra el cierre del Reinfo. El gremio también exige ampliar por cuatro años la formalización minera, restituir la exención de responsabilidad penal y censurar al ministro de Energía y Minas, Guillermo Shinno.",
     "redirectionUrl": "https://larepublica.pe/economia/2026/12/06/confemin-anuncia-movilizacion-nacional-contra-el-cierre-del-reinfo-y-exige-ampliar-la-formalizacion-minera-por-cuatro-anoshnews-172530"
   },
   {
-    "uid": "economia-002",
-    "updateDate": "2026-12-07T19:34:10.0Z",
+    "uid": "economia-003",
+    "updateDate": "2026-12-07T19:41:42.0Z",
     "titleText": "Economía",
     "mainText": "Economía. Accenture despide a John Walsh, director ejecutivo para las Américas, por una relación no revelada con una empleada. Accenture anunció el despido de John Walsh, director ejecutivo de su negocio en América, por una relación con una empleada.",
     "redirectionUrl": "https://elcomercio.pe/economia/accenture-despide-a-john-walsh-director-ejecutivo-para-las-americas-por-una-relacion-no-revelada-con-una-empleada-l-ultimas-noticia/"
   },
   {
-    "uid": "economia-003",
-    "updateDate": "2026-12-07T19:34:10.0Z",
-    "titleText": "Economía",
-    "mainText": "Economía. Tipo de cambio hoy en Perú: ¿en cuánto cerró el dólar este lunes 7 de diciembre?. El lunes 7 de diciembre, el dólar en Perú comenzó el día con un ligero descenso mientras los inversionistas están muy atentos a las decisiones de la Reserva Federal de Estados Unidos (FED), que podrían aumentar las tasas de interés en 0.25 puntos porcentuales esta semana.",
-    "redirectionUrl": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-7-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/"
-  },
-  {
     "uid": "economia-004",
-    "updateDate": "2026-12-07T19:34:10.0Z",
+    "updateDate": "2026-12-07T19:41:42.0Z",
     "titleText": "Economía",
     "mainText": "Economía. El Niño: 11 entidades financieras podrán ofrecer créditos y reprogramaciones a las MYPE con garantías del Fondo CRECER: ¿cuáles son?. Desde este 7 de diciembre, 11 entidades financieras pueden utilizar las garantías excepcionales del Fondo CRECER para respaldar nuevos créditos y reprogramaciones de préstamos vigentes a micro y pequeñas empresas (MYPE) que operan en los departamentos comprendidos en las declaratorias de emergencia por el fenómeno El Niño 2026-2027.",
     "redirectionUrl": "https://rpp.pe/economia/economia/el-nino-11-entidades-financieras-podran-ofrecer-creditos-y-reprogramaciones-a-las-mype-con-garantias-del-fondo-crecer-cuales-son-noticia-1721685"
   },
   {
     "uid": "economia-005",
-    "updateDate": "2026-12-07T19:34:10.0Z",
+    "updateDate": "2026-12-07T19:41:42.0Z",
     "titleText": "Economía",
-    "mainText": "Economía. Ministro de Energía y Minas espera que el Senado extienda el plazo de seis meses del dictamen para formalizar a mineros. Aunque la propuesta aprobada en Diputados plantea \"cerrar el Reinfo\" el 31 de diciembre de 2026, el proceso de formalización podría extenderse más allá de esa fecha. El ministro Guillermo Shinno espera que el Senado amplíe los seis meses previstos para completar la adecuación de los mineros.",
-    "redirectionUrl": "https://larepublica.pe/economia/2026/12/07/reinfo-ministro-de-energia-y-minas-abre-la-puerta-a-ampliar-plazo-de-seis-meses-para-formalizar-a-mineros-hnews-338331"
+    "mainText": "Economía. Tipo de cambio hoy en Perú: ¿en cuánto cerró el dólar este lunes 7 de diciembre?. El lunes 7 de diciembre, el dólar en Perú comenzó el día con un ligero descenso mientras los inversionistas están muy atentos a las decisiones de la Reserva Federal de Estados Unidos (FED), que podrían aumentar las tasas de interés en 0.25 puntos porcentuales esta semana.",
+    "redirectionUrl": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-7-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/"
   }
 ]
