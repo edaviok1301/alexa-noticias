@@ -1,23 +1,37 @@
 [
   {
     "uid": "mundo-001",
-    "updateDate": "2026-10-31T04:30:26.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Mundo",
-    "mainText": "Mundo. México advierte que la frontera con EE.UU. no puede modificarse por decisión de Texas. La Cancillería mexicana rechazó que el Gobierno de Texas pueda modificar unilateralmente la frontera entre México y Estados Unidos. La advertencia responde al anuncio de las autoridades texanas sobre la apropiación de nueve islas del río Bravo.",
-    "redirectionUrl": "https://elcomercio.pe/mundo/mexico/mexico-advierte-que-la-frontera-con-estados-unidos-no-puede-modificarse-por-decision-de-texas-ultimas-noticia/"
+    "mainText": "Mundo. Lluvias inundan los refugios de desplazados en Gaza: \"Esto no es vida\". El segundo temporal del invierno dejó al menos 31 000 tiendas de campaña dañadas y unas 144 000 personas afectadas en la Franja de Gaza, según el Comité de Emergencia Invernal.",
+    "redirectionUrl": "https://rpp.pe/mundo/actualidad/lluvias-inundan-los-refugios-de-desplazados-en-gaza-esto-no-es-vida-noticia-1721689"
   },
   {
     "uid": "mundo-002",
-    "updateDate": "2026-10-31T04:30:26.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Mundo",
-    "mainText": "Mundo. Keiko Fujimori señaló que dos megacárceles tipo el Cecot salvadoreño pueden construirse en el Perú en siete meses. Fujimori sostuvo que dependerá mucho de la \"decisión política y los presupuestos\" para conseguir ese objetivo.",
-    "redirectionUrl": "https://rpp.pe/mundo/latinoamerica/keiko-fujimori-senalo-que-dos-megacarceles-tipo-el-cecot-salvadoreno-pueden-construirse-en-el-peru-en-siete-meses-noticia-1715295"
+    "mainText": "Mundo. Liberaron 361 langostas al mar en un ritual budista: 2 años después terminaron en un tribunal británico por este motivo. Autoridades alertaron sobre el riesgo que estas especies no autóctonas presentan para la fauna marina local, incluyendo la posible propagación de enfermedades como la gaffkemia.",
+    "redirectionUrl": "https://larepublica.pe/mundo/2026/11/27/soltaron-361-langostas-al-mar-durante-una-ceremonia-budista-y-dos-anos-despues-el-caso-llego-a-un-tribunal-britanico-2179710"
   },
   {
     "uid": "mundo-003",
-    "updateDate": "2026-10-31T04:30:26.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Mundo",
-    "mainText": "Mundo. María Corina Machado en su primera rueda de prensa: \"El país necesita justicia, no impunidad\". María Corina Machado en su primera rueda de prensa: \"El país necesita justicia, no impunidad\"",
-    "redirectionUrl": "http://peru21.pe/mundo/maria-corina-machado-en-su-primera-rueda-de-prensa-el-pais-necesita-justicia-no-impunidad/"
+    "mainText": "Mundo. ¿Cuánto podría durar el gobierno de Eisenkot en Israel? El papel decisivo de los ultraortodoxos y los desafíos que enfrentará. Gadi Eisenkot busca desplazar a Benjamin Netanyahu, pero la fortaleza de su eventual gobierno dependerá de los acuerdos que consiga con formaciones de distintas tendencias. Analistas consultados por El Comercio coinciden en que el cambio podría modificar el tono político de Israel, aunque no necesariamente sus prioridades de seguridad",
+    "redirectionUrl": "https://elcomercio.pe/mundo/oriente-medio/israel-gadi-eisenkot-busca-formar-gobierno-para-desplazar-a-benjamin-netanyahu-cuando-sera-la-votacion-en-la-kneset-y-cuantos-votos-necesita-noticia/"
+  },
+  {
+    "uid": "mundo-004",
+    "updateDate": "2026-12-07T19:33:33.0Z",
+    "titleText": "Mundo",
+    "mainText": "Mundo. Multimillonario francés recibe una bofetada antes de su juicio por soborno. Un hombre abofeteó al multimillonario francés Vincent Bolloré este lunes cuando llegaba a un tribunal de París para ser juzgado por presuntamente sobornar al presidente de Togo a cambio de contratos portuarios, constataron periodistas de AFP.",
+    "redirectionUrl": "https://gestion.pe/mundo/internacional/multimillonario-frances-vincent-bollore-recibe-una-bofetada-antes-de-un-juicio-noticia/"
+  },
+  {
+    "uid": "mundo-005",
+    "updateDate": "2026-12-07T19:33:33.0Z",
+    "titleText": "Mundo",
+    "mainText": "Mundo. La gobernadora de Nueva York propone más impuestos a los ricos para ampliar el cuidado infantil. La gobernador Kathy Hochul justificó su propuesta al señalar que un estudio reveló que el cuidado infantil universal podría permitir que casi 30.000 padres solo en la ciudad de Nueva York se reincorporen al mercado laboral, lo",
+    "redirectionUrl": "https://rpp.pe/mundo/estados-unidos/la-gobernadora-de-nueva-york-propone-mas-impuestos-a-los-ricos-para-el-cuidado-infantil-noticia-1721690"
   }
 ]

@@ -1,9 +1,16 @@
 [
   {
     "uid": "gastronomia-001",
-    "updateDate": "2026-10-31T04:30:32.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Gastronomía",
-    "mainText": "Gastronomía. ¡Orgullo peruano! Chiara Nicolini conquista el Top 10 mundial de barismo y se convierte en la mejor de Latinoamérica. Perú hace historia: Chiara Nicolini clasifica a las semifinales del Mundial de Barismo 2026",
-    "redirectionUrl": "http://peru21.pe/gastronomia/peru-hace-historia-chiara-nicolini-clasifica-las-semifinales-del-mundial-de-barismo-2026/"
+    "mainText": "Gastronomía. Taste Tomorrow 2026: qué revelan las nuevas tendencias de panadería y pastelería sobre nuestras ansiedades. Taste Tomorrow 2026 revela las tendencias de panadería y pastelería que marcarán los próximos años y retrata a un consumidor que busca en la comida refugio frente a la incertidumbre.",
+    "redirectionUrl": "https://elcomercio.pe/somos/taste-tomorrow-2026-que-revelan-las-nuevas-tendencias-de-panaderia-y-pasteleria-sobre-nuestras-ansiedades-noticia/"
+  },
+  {
+    "uid": "gastronomia-002",
+    "updateDate": "2026-12-07T19:33:33.0Z",
+    "titleText": "Gastronomía",
+    "mainText": "Gastronomía. Fenómeno El Niño pone a prueba a los restaurantes: así se preparan las cafeterías y cebicherías. Una taza de café o un cebiche pueden parecer ajenos a los efectos de un fenómeno climático. Sin embargo, detrás de cada preparación hay una cadena de producción, transporte y abastecimiento que puede verse alterada por las lluvias, las inundaciones o las dificultades para trasladar alimentos. Con El Niño costero en el horizonte, los restaurantes y cafeterías comienzan a revisar cómo sostener sus…",
+    "redirectionUrl": "https://elcomercio.pe/somos/tendencias/fenomeno-el-nino-pone-a-prueba-a-los-restaurantes-asi-se-preparan-las-cafeterias-y-cebicherias-noticia/"
   }
 ]

@@ -1,23 +1,37 @@
 [
   {
     "uid": "politica-001",
-    "updateDate": "2026-10-31T04:30:10.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Política",
-    "mainText": "Política. Municipalidad de Lima: estos son los resultados de la ONPE al 99.989% de actas contabilizadas. A casi un mes de las elecciones del 4 de octubre, la Oficina Nacional de Procesos Electorales (ONPE) registra un avance de 99.989% de actas contabilizadas para la Municipalidad de Lima. A las 3:15 p.m. de este viernes 30 solo faltaban 3 actas del Jurado Electoral Especial (JEE).",
-    "redirectionUrl": "https://elcomercio.pe/politica/elecciones/alcaldia-de-lima-resultados-onpe-100-de-elecciones-regionales-y-municipales-2026-rafael-lopez-aliaga-de-renovacion-popular-y-francis-allison-de-avanza-pais-ultimas-noticia/"
+    "mainText": "Política. Comisión de Procedimientos Especiales del Senado inicia la convocatoria para elegir a los magistrados del TC. El concurso público busca cubrir seis plazas en el Tribunal Constitucional. Los ciudadanos podrán presentar tachas contra los postulantes admitidos y el proceso contempla una evaluación curricular y entrevistas personales antes de la publicación de los resultados finales, prevista para mayo de 2027.",
+    "redirectionUrl": "https://larepublica.pe/politica/2026/12/07/comision-de-procedimientos-especiales-del-senado-inicia-la-convocatoria-para-elegir-a-los-magistrados-del-tribunal-constitucional-hnews-611940"
   },
   {
     "uid": "politica-002",
-    "updateDate": "2026-10-31T04:30:10.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Política",
-    "mainText": "Política. Elecciones en Brasil: ¿por qué sus resultados se conocen más rápido que en el Perú?. Brasil puede conocer los resultados de una elección presidencial pocas horas después del cierre de las urnas. En el Perú, en cambio, el conteo puede extenderse durante semanas. La diferencia está en cómo se emiten, cuentan y transmiten los votos, pero también en los mecanismos de fiscalización de cada sistema. Los detalles en esta nota.",
-    "redirectionUrl": "https://rpp.pe/politica/elecciones/elecciones-en-brasil-por-que-sus-resultados-se-conocen-mas-rapido-que-en-el-peru-noticia-1715285"
+    "mainText": "Política. Fiscalía interviene al IRTP por contratos de S/ 6.4 millones en visita del papa León XIV. El Ministerio Público realizó diligencias en la sede del Instituto Nacional de Radio y Televisión del Perú (IRTP) y en inmuebles vinculados a la empresa Jaguar Media S.A.C por presuntas irregularidades en contratos de transmision en visita del papa León XIV.",
+    "redirectionUrl": "https://gestion.pe/peru/politica/fiscalia-intervino-al-irtp-por-contratos-de-s-64-millones-en-visita-del-papa-leon-xiv-noticia/"
   },
   {
     "uid": "politica-003",
-    "updateDate": "2026-10-31T04:30:10.0Z",
+    "updateDate": "2026-12-07T19:33:33.0Z",
     "titleText": "Política",
-    "mainText": "Política. Keiko Fujimori visita Centro de Confinamiento del Terrorismo (CECOT) en El Salvador. Keiko Fujimori visita El Salvador para reunirse con Nayib Bukele y abordar temas de seguridad y educación. Luego, participará en la Cumbre Iberoamericana en España.",
-    "redirectionUrl": "http://peru21.pe/politica/keiko-fujimori-se-reune-este-jueves-29-con-nayib-bukele-presidente-de-el-salvador/"
+    "mainText": "Política. Doce mociones contra ministros en cinco meses: ¿Cuál es el estado de cada iniciativa en la Cámara de Diputados?. Dos mociones de censura y siete pedidos de interpelación forman parte de las iniciativas presentadas contra seis integrantes del Gabinete.",
+    "redirectionUrl": "https://elcomercio.pe/politica/doce-mociones-contra-ministros-en-cinco-meses-cual-es-el-estado-de-cada-iniciativa-en-la-camara-de-diputados-noticia/"
+  },
+  {
+    "uid": "politica-004",
+    "updateDate": "2026-12-07T19:33:33.0Z",
+    "titleText": "Política",
+    "mainText": "Política. Alcaldía de Lima: admiten a trámite demanda de Renovación Popular contra el JNE. El Noveno Juzgado Constitucional de Lima programó la audiencia para el 8 de abril de 2027, más de tres meses después del inicio de la nueva gestión municipal. La organización política busca dejar sin efecto el criterio del JNE que impide a López Aliaga volver a ejercer como alcalde durante el periodo 2027-2030.",
+    "redirectionUrl": "https://rpp.pe/politica/elecciones/alcaldia-de-lima-admiten-a-tramite-demanda-de-renovacion-popular-contra-el-jne-noticia-1721688"
+  },
+  {
+    "uid": "politica-005",
+    "updateDate": "2026-12-07T19:33:33.0Z",
+    "titleText": "Política",
+    "mainText": "Política. Lucio Rojas es el virtual gobernador regional de Pasco, según resultados de la ONPE. Lucio Rojas Vitor, candidato del Partido Frente de la Esperanza 2021, lidera los resultados de la segunda vuelta regional en Pasco frente a Luis Marin Pomachagua Osorio, de Podemos Perú. Conoce cuántos votos obtuvo cada postulante y el avance del conteo oficial de la ONPE.",
+    "redirectionUrl": "https://larepublica.pe/politica/2026/12/07/lucio-rojas-es-el-virtual-gobernador-regional-de-pasco-segun-resultados-de-la-onpe-hnews-260414"
   }
 ]
