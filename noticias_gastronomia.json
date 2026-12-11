@@ -1,16 +1,23 @@
 [
   {
     "uid": "gastronomia-001",
-    "updateDate": "2026-12-10T21:29:00.0Z",
+    "updateDate": "2026-12-11T22:31:01.0Z",
+    "titleText": "Gastronomía",
+    "mainText": "Gastronomía. Barranca: Policía investiga muerte de una mujer en un restaurante de la playa Chorrillos. Tres personas han sido detenidas en medio de las investigaciones sobre este suceso en Barranca.",
+    "redirectionUrl": "https://rpp.pe/peru/lima/barranca-la-policia-investiga-muerte-de-una-mujer-en-un-restaurante-de-la-playa-chorrillos-noticia-1722353"
+  },
+  {
+    "uid": "gastronomia-002",
+    "updateDate": "2026-12-11T22:31:01.0Z",
     "titleText": "Gastronomía",
     "mainText": "Gastronomía. Desde 2011, restaurantes de EE.UU. devuelven sus conchas de ostras al mar y hoy son arrecifes llenos de peces y cangrejos. Este esfuerzo no solo protege a especies juveniles de depredadores, sino que también mejora la calidad del agua al filtrar algas, beneficiando así a la biodiversidad marina en Florida.",
     "redirectionUrl": "https://larepublica.pe/ciencia/2026/12/10/desde-2011-restaurantes-de-eeuu-devuelven-sus-conchas-de-ostras-al-mar-y-hoy-son-arrecifes-llenos-de-peces-y-cangrejos-951000"
   },
   {
-    "uid": "gastronomia-002",
-    "updateDate": "2026-12-10T21:29:00.0Z",
+    "uid": "gastronomia-003",
+    "updateDate": "2026-12-11T22:31:01.0Z",
     "titleText": "Gastronomía",
-    "mainText": "Gastronomía. PNP detuvo a tres ciudadanos venezolanos presuntos integrantes de la banda ‘Los Intocables de Pisco’. En el operativo, las fuerzas del orden incautaron una pistola y municiones, así como un arma blanca, entre otros elementos.",
-    "redirectionUrl": "https://rpp.pe/peru/ica/pnp-detuvo-a-tres-ciudadanos-venezolanos-presuntos-integrantes-de-la-banda-los-intocables-de-pisco-noticia-1722119"
+    "mainText": "Gastronomía. Chispa, un nuevo festival que apuesta por la innovación y el futuro de la gastronomía peruana. Impulsada por Gastón Acurio y la plataforma Filo por su décimo aniversario, esta ciudad gastronómica dividida en ocho universos debutará del 18 al 21 de noviembre de 2027 bajo el lema 'El sabor de lo nuevo' para reunir propuestas inéditas de grandes referentes y cocineros emergentes.",
+    "redirectionUrl": "https://rpp.pe/videos/actualidad/chispa-el-nuevo-festival-de-gaston-acurio-y-filo-que-apuesta-por-la-innovacion-y-los-jovenes-talentos-de-la-cocina-peruana-noticia-1722320"
   }
 ]

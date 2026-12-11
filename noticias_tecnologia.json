@@ -1,37 +1,37 @@
 [
   {
     "uid": "tecnologia-001",
-    "updateDate": "2026-12-10T21:29:00.0Z",
+    "updateDate": "2026-12-11T22:31:01.0Z",
+    "titleText": "Tecnología",
+    "mainText": "Tecnología. Universidad crea tipografía especial para impedir que la IA copie textos. Sans AI es una tipografía disponible gratuitamente como una extensión de Chrome",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/inteligencia-artificial/universidad-crea-tipografia-especial-para-impedir-que-la-ia-copie-textos-noticia/"
+  },
+  {
+    "uid": "tecnologia-002",
+    "updateDate": "2026-12-11T22:31:01.0Z",
+    "titleText": "Tecnología",
+    "mainText": "Tecnología. Solo un país sudamericano entre ganadores de las ‘olimpiadas’ de robótica en Puerto Rico. Equipos de Malasia, Hungría, Japón, Pakistán, Venezuela, El Salvador y la India conquistaron los títulos mundiales en las distintas categorías de la World Robot Olympiad (WRO) International Final 2026, una de las competiciones de robótica más importantes del mundo, celebrada en Puerto Rico. Malasia dominó el palmarés al conquistar dos títulos mundiales.",
+    "redirectionUrl": "https://gestion.pe/tecnologia/solo-un-pais-sudamericano-entre-ganadores-de-la-competicion-mundial-de-robotica-en-puerto-rico-noticia/"
+  },
+  {
+    "uid": "tecnologia-003",
+    "updateDate": "2026-12-11T22:31:01.0Z",
+    "titleText": "Tecnología",
+    "mainText": "Tecnología. Desde celulares hasta accesorios: ideas tecnológicas para sorprender a tus seres queridos en esta Navidad.",
+    "redirectionUrl": "https://elcomercio.pe/respuestas/tecnologia/desde-celulares-hasta-accesorios-ideas-tecnologicas-para-sorprender-a-tus-seres-queridos-en-esta-navidad-tdpe-noticia/"
+  },
+  {
+    "uid": "tecnologia-004",
+    "updateDate": "2026-12-11T22:31:01.0Z",
     "titleText": "Tecnología",
     "mainText": "Tecnología. Diferenciar entre el fútbol femenino o masculino no es tan fácil si se oculta el género. El estudio, en el que se presentó solo datos como la posición dinámica de los jugadores, demostró solo un 55,1% entre sus participantes, solo ligeramente superior a elegir al azar",
     "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/diferenciar-entre-el-futbol-femenino-o-masculino-no-es-tan-facil-si-se-oculta-el-genero-noticia/"
   },
   {
-    "uid": "tecnologia-002",
-    "updateDate": "2026-12-10T21:29:00.0Z",
-    "titleText": "Tecnología",
-    "mainText": "Tecnología. OpenAI aplica cambios a ChatGPT para interrumpir conversaciones con riesgo de violencia. OpenAI divulgó este miércoles cambios en su popular agente de inteligencia artificial (IA) ChatGPT para interrumpir conversaciones con riesgo de violencia meses después de que trascendiera su uso por parte de la joven que perpetró una matanza en Tumbler Ridge (Canadá).",
-    "redirectionUrl": "https://gestion.pe/tecnologia/openai-aplica-cambios-a-chatgpt-para-interrumpir-conversaciones-con-riesgo-de-violencia-noticia/"
-  },
-  {
-    "uid": "tecnologia-003",
-    "updateDate": "2026-12-10T21:29:00.0Z",
-    "titleText": "Tecnología",
-    "mainText": "Tecnología. Kodak revive el microfilm analógico para blindar archivos críticos frente a ciberataques. La compañía retomará su comercialización global en 2027 para ofrecer a gobiernos, bibliotecas y empresas un soporte duradero e inmune a fallos digitales o ataques de ‘ransomware’",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/empresas/kodak-revive-el-microfilm-analogico-para-blindar-archivos-criticos-frente-a-ciberataques-noticia/"
-  },
-  {
-    "uid": "tecnologia-004",
-    "updateDate": "2026-12-10T21:29:00.0Z",
-    "titleText": "Tecnología",
-    "mainText": "Tecnología. ¿Cómo controlar tus gastos en streaming y videojuegos? Cinco consejos para gestionar tus suscripciones digitales. Hoy en día se tiene suscripciones para ver series, películas, esuchar música o jugar. Llevar un registro puede ser muy saludable para tu bolsillo y hacerse la siguiente pregunta: ¿lo estoy usando lo suficiente como para volver a pagarlo?",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/como-controlar-tus-gastos-en-streaming-y-videojuegos-cinco-consejos-para-gestionar-tus-suscripciones-digitales-internet-redes-sociales-musica-noticia/"
-  },
-  {
     "uid": "tecnologia-005",
-    "updateDate": "2026-12-10T21:29:00.0Z",
+    "updateDate": "2026-12-11T22:31:01.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. Mundial 2026, Keiko Fujimori, BTS, Therian, Papa León: esto es lo más buscado por peruanos en Google. También se preguntaron: ¿Cómo saber dónde votar? ¿Qué es farmear aura? El resumen anual refleja el interés del país por el fútbol, la política, la música y los fenómenos virales de Internet",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/mundial-2026-keiko-fujimori-bts-therian-papa-leon-esto-es-lo-mas-buscado-por-peruanos-en-google-noticia/"
+    "mainText": "Tecnología. OpenAI publica estudio detallado sobre el consumo de agua y de electricidad de ChatGPT. Es uno de los temas más controvertidos sobre la inteligencia artificial. Según la firma tecnológica, cada consulta equivale a ver poco más de dos minutos de televisión. Además, todo depende de la consulta",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/inteligencia-artificial/openai-publica-estudio-detallado-sobre-el-consumo-de-agua-y-de-electricidad-de-chatgpt-ecologia-noticia/"
   }
 ]
