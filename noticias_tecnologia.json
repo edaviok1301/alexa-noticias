@@ -1,37 +1,37 @@
 [
   {
     "uid": "tecnologia-001",
-    "updateDate": "2026-12-11T22:31:01.0Z",
+    "updateDate": "2026-12-12T21:08:18.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. Universidad crea tipografía especial para impedir que la IA copie textos. Sans AI es una tipografía disponible gratuitamente como una extensión de Chrome",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/inteligencia-artificial/universidad-crea-tipografia-especial-para-impedir-que-la-ia-copie-textos-noticia/"
-  },
-  {
-    "uid": "tecnologia-002",
-    "updateDate": "2026-12-11T22:31:01.0Z",
-    "titleText": "Tecnología",
-    "mainText": "Tecnología. Solo un país sudamericano entre ganadores de las ‘olimpiadas’ de robótica en Puerto Rico. Equipos de Malasia, Hungría, Japón, Pakistán, Venezuela, El Salvador y la India conquistaron los títulos mundiales en las distintas categorías de la World Robot Olympiad (WRO) International Final 2026, una de las competiciones de robótica más importantes del mundo, celebrada en Puerto Rico. Malasia dominó el palmarés al conquistar dos títulos mundiales.",
-    "redirectionUrl": "https://gestion.pe/tecnologia/solo-un-pais-sudamericano-entre-ganadores-de-la-competicion-mundial-de-robotica-en-puerto-rico-noticia/"
-  },
-  {
-    "uid": "tecnologia-003",
-    "updateDate": "2026-12-11T22:31:01.0Z",
-    "titleText": "Tecnología",
-    "mainText": "Tecnología. Desde celulares hasta accesorios: ideas tecnológicas para sorprender a tus seres queridos en esta Navidad.",
+    "mainText": "Tecnología. Ideas tecnológicas para sorprender a tus seres queridos en esta Navidad. Desde celulares hasta accesorios: ideas tecnológicas para sorprender a tus seres queridos en esta Navidad",
     "redirectionUrl": "https://elcomercio.pe/respuestas/tecnologia/desde-celulares-hasta-accesorios-ideas-tecnologicas-para-sorprender-a-tus-seres-queridos-en-esta-navidad-tdpe-noticia/"
   },
   {
-    "uid": "tecnologia-004",
-    "updateDate": "2026-12-11T22:31:01.0Z",
+    "uid": "tecnologia-002",
+    "updateDate": "2026-12-12T21:08:18.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. Diferenciar entre el fútbol femenino o masculino no es tan fácil si se oculta el género. El estudio, en el que se presentó solo datos como la posición dinámica de los jugadores, demostró solo un 55,1% entre sus participantes, solo ligeramente superior a elegir al azar",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/diferenciar-entre-el-futbol-femenino-o-masculino-no-es-tan-facil-si-se-oculta-el-genero-noticia/"
+    "mainText": "Tecnología. OpenAI lanza GPT-6.3 Astra tras tibia recepción de su anterior modelo de IA: las mejoras.",
+    "redirectionUrl": "https://gestion.pe/tecnologia/openai-lanza-gpt-63-astra-tras-tibia-recepcion-de-su-anterior-modelo-de-ia-que-mejoras-trae-noticia/"
+  },
+  {
+    "uid": "tecnologia-003",
+    "updateDate": "2026-12-12T21:08:18.0Z",
+    "titleText": "Tecnología",
+    "mainText": "Tecnología. Muere el mono Punch, el macaco japonés que se viralizó por su peluche. Punch murió en el zoológico de Ichikawa, en Japón, tras varios días enfermo. Su historia conmovió a millones de usuarios en redes sociales.",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/ciencias/muere-el-mono-punch-el-macaco-japones-que-se-viralizo-por-su-peluche-japon-ultimas-noticia/"
+  },
+  {
+    "uid": "tecnologia-004",
+    "updateDate": "2026-12-12T21:08:18.0Z",
+    "titleText": "Tecnología",
+    "mainText": "Tecnología. The Game Awards 2026: “The Witcher 4”, “Injustice 3”, un nuevo “Bioshock” y más revelaciones de la velada. El ‘Oscar de los videojuegos’ nos presentó un vistazo de los títulos que saldrán este 2027 y 2028",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/videojuegos/the-game-awards-2026-the-witcher-4-injustice-3-un-nuevo-bioshock-y-mas-revelaciones-de-la-velada-noticia/"
   },
   {
     "uid": "tecnologia-005",
-    "updateDate": "2026-12-11T22:31:01.0Z",
+    "updateDate": "2026-12-12T21:08:18.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. OpenAI publica estudio detallado sobre el consumo de agua y de electricidad de ChatGPT. Es uno de los temas más controvertidos sobre la inteligencia artificial. Según la firma tecnológica, cada consulta equivale a ver poco más de dos minutos de televisión. Además, todo depende de la consulta",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/inteligencia-artificial/openai-publica-estudio-detallado-sobre-el-consumo-de-agua-y-de-electricidad-de-chatgpt-ecologia-noticia/"
+    "mainText": "Tecnología. Qué consecuencias puede tener para la humanidad la carrera armamentística que se está desarrollando en el espacio. EE.UU., China, Rusia e India han completado pruebas cinéticas antisatélite destructivas en órbita. Otros nueve países también están desarrollando sistemas similares de \"contramedidas espaciales\".",
+    "redirectionUrl": "https://elcomercio.pe/bbc-news-mundo/que-consecuencias-puede-tener-para-la-humanidad-la-carrera-armamentistica-que-se-esta-desarrollando-en-el-espacio-noticia/"
   }
 ]
