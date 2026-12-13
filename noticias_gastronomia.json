@@ -1,7 +1,14 @@
 [
   {
     "uid": "gastronomia-001",
-    "updateDate": "2026-12-12T21:08:18.0Z",
+    "updateDate": "2026-12-13T20:28:09.0Z",
+    "titleText": "Gastronomía",
+    "mainText": "Gastronomía. Dos conocidas pollerías anuncian cambios en sabor de papas fritas por el impacto del Fenómeno El Niño.",
+    "redirectionUrl": "https://elcomercio.pe/respuestas/que/dos-conocidas-pollerias-anuncian-cambios-en-sabor-de-papas-fritas-por-el-impacto-del-fenomeno-el-nino-tdpe-noticia/"
+  },
+  {
+    "uid": "gastronomia-002",
+    "updateDate": "2026-12-13T20:28:09.0Z",
     "titleText": "Gastronomía",
     "mainText": "Gastronomía. Desde 2011, restaurantes de EE.UU. devuelven sus conchas de ostras al mar y hoy son arrecifes llenos de peces y cangrejos. Este esfuerzo no solo protege a especies juveniles de depredadores, sino que también mejora la calidad del agua al filtrar algas, beneficiando así a la biodiversidad marina en Florida.",
     "redirectionUrl": "https://larepublica.pe/ciencia/2026/12/10/desde-2011-restaurantes-de-eeuu-devuelven-sus-conchas-de-ostras-al-mar-y-hoy-son-arrecifes-llenos-de-peces-y-cangrejos-951000"
