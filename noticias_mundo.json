@@ -1,37 +1,37 @@
 [
   {
     "uid": "mundo-001",
-    "updateDate": "2026-12-16T01:39:39.0Z",
-    "titleText": "Mundo",
-    "mainText": "Mundo. Exvicepresidente ecuatoriano Jorge Glas denuncia que su defendido padece tuberculosis, según abogada. Sonia Vera -la abogada del encarcelado exvicepresidente de Ecuador, Jorge Glas (2013-2017)- denunció este martes que su defendido dio positivo en una prueba molecular de tuberculosis y acusó al Estado ecuatoriano de exponerlo a un “riesgo mortal”.",
-    "redirectionUrl": "https://elcomercio.pe/mundo/latinoamerica/jorge-glas-exvicepresidente-de-ecuador-denuncia-que-su-defendido-padece-tuberculosis-segun-abogada-sonia-vera-daniel-noboa-ultimas-noticia/"
-  },
-  {
-    "uid": "mundo-002",
-    "updateDate": "2026-12-16T01:39:39.0Z",
-    "titleText": "Mundo",
-    "mainText": "Mundo. Nvidia se desploma 50% desde su máximo en medio de la crisis de Jensen Huang. Las acciones de Nvidia Corp. registran una volatilidad histórica en medio del intenso escrutinio público sobre su director ejecutivo, Jensen Huang.",
-    "redirectionUrl": "https://gestion.pe/mundo/internacional/nvidia-se-desploma-50-desde-su-maximo-en-medio-de-la-crisis-de-jensen-huang-noticia/"
-  },
-  {
-    "uid": "mundo-003",
-    "updateDate": "2026-12-16T01:39:39.0Z",
+    "updateDate": "2026-12-16T16:22:21.0Z",
     "titleText": "Mundo",
     "mainText": "Mundo. La gigantesca presa de Sudamérica que generó electricidad para 36 días de consumo mundial y afronta una renovación histórica. La planta, que provee el 89% del consumo eléctrico en Paraguay y el 7% en Brasil, estima cerrar 2026 con más de 81 millones de MWh, su segundo mejor registro en ocho años.",
     "redirectionUrl": "https://larepublica.pe/mundo/2026/12/14/la-gigantesca-presa-de-sudamerica-que-genero-electricidad-para-36-dias-de-consumo-mundial-y-afronta-una-renovacion-historica-405258"
   },
   {
-    "uid": "mundo-004",
-    "updateDate": "2026-12-16T01:39:39.0Z",
+    "uid": "mundo-002",
+    "updateDate": "2026-12-16T16:22:21.0Z",
     "titleText": "Mundo",
-    "mainText": "Mundo. Temblor en Chile hoy 15 de diciembre: Epicentro del sismo según CSN. ¿Cuál fue el último Temblor en Chile hoy 15 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
-    "redirectionUrl": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-15-de-diciembre-epicentro-del-sismo-segun-csn-live-3760"
+    "mainText": "Mundo. JPMorgan capta US$ 18,000 millones de clientes de América Latina.",
+    "redirectionUrl": "https://gestion.pe/mundo/internacional/jpmorgan-capta-us-18000-millones-de-clientes-latinoamericanos-que-invierten-en-el-exterior-noticia/"
+  },
+  {
+    "uid": "mundo-003",
+    "updateDate": "2026-12-16T16:22:21.0Z",
+    "titleText": "Mundo",
+    "mainText": "Mundo. ¿'Avengers: Doomsday' tiene escenas postcréditos? Lo que debes saber antes de ir al cine. RPP ya vio la nueva película de Marvel y te cuenta qué ocurre después de los créditos. Atención: esta nota contiene spoilers.",
+    "redirectionUrl": "https://rpp.pe/cine/internacional/avengers-doomsday-tiene-escenas-postcreditos-lo-que-debes-saber-antes-de-ir-al-cine-noticia-1723047"
+  },
+  {
+    "uid": "mundo-004",
+    "updateDate": "2026-12-16T16:22:21.0Z",
+    "titleText": "Mundo",
+    "mainText": "Mundo. La emotiva liberación de presos políticos en Venezuela y lo que todavía falta para recuperar la democracia. La masiva liberación de presos políticos en Venezuela es un avance, pero no garantiza una apertura democrática. Analistas consultados por El Comercio advierten que el chavismo aún no da señales de estar dispuesto a ceder el poder ni de allanar el camino hacia elecciones libres en el 2027",
+    "redirectionUrl": "https://elcomercio.pe/mundo/venezuela/venezuela-libera-a-182-presos-politicos-que-significa-el-indulto-de-delcy-rodriguez-y-que-falta-para-la-transicion-democratica-y-las-elecciones-presidenciales-noticia/"
   },
   {
     "uid": "mundo-005",
-    "updateDate": "2026-12-16T01:39:39.0Z",
+    "updateDate": "2026-12-16T16:22:21.0Z",
     "titleText": "Mundo",
-    "mainText": "Mundo. Cómo la investigación del 7 de octubre podría marcar el final de la carrera política de Netanyahu. Israel investigará las decisiones políticas y militares que precedieron a la masacre de Hamás del 7 de octubre del 2023, en una pesquisa que podría comprometer a Netanyahu y a otros altos responsables. Para el analista Carlos Novoa, si se demuestra que el ex primer ministro desatendió las amenazas, podría ser el final de su carrera política",
-    "redirectionUrl": "https://elcomercio.pe/mundo/oriente-medio/israel-investigara-la-masacre-de-hamas-del-7-de-octubre-y-las-responsabilidades-de-benjamin-netanyahu-gadi-eisenkot-noticia/"
+    "mainText": "Mundo. Desde 2021, invierte en fusión nuclear para frenar el cambio climático y ahora vuelve a 'Avengers' como villano: el giro de Robert Downey Jr.. El actor y productor estadounidense fundó FootPrint Coalition, enfocándose en soluciones tecnológicas para retos ecológicos mediante inversiones estratégicas.",
+    "redirectionUrl": "https://larepublica.pe/mundo/2026/12/08/salio-de-prision-conquisto-hollywood-e-invierte-en-fusion-nuclear-desde-2021-hoy-vuelve-a-hacer-historia-con-avengers-694824"
   }
 ]
