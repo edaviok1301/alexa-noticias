@@ -1,30 +1,23 @@
 [
   {
     "uid": "gastronomia-001",
-    "updateDate": "2026-12-18T11:40:27.0Z",
-    "titleText": "Gastronomía",
-    "mainText": "Gastronomía. El otro lado de la ‘crisis de la papa’ en las pollerías: una oportunidad que está en los Andes. Tiyapuy, la marca de snacks de Carlos Añaños, busca elevar su producción de papas nativas prefritas congeladas. Por su parte, Corpapa explica cómo mantiene el abastecimiento a cadenas de restaurantes locales mediante una planificación de cultivos que permite ofrecer precios justos a los agricultores.",
-    "redirectionUrl": "https://gestion.pe/g-de-gestion/reportaje/pollerias-norkys-y-rockys-precio-de-la-papa-y-papas-nativas-peruanas-tiyapuy-envios-a-chile-y-alemania-noticia/"
-  },
-  {
-    "uid": "gastronomia-002",
-    "updateDate": "2026-12-18T11:40:27.0Z",
-    "titleText": "Gastronomía",
-    "mainText": "Gastronomía. Callao: delincuentes balearon cebichería en presencia de comensales. Según testimonios recabados por RPP, sujetos a bordo de dos motocicletas llegaron al negocio y dispararon múltiples veces.",
-    "redirectionUrl": "https://rpp.pe/peru/callao/callao-delincuentes-balearon-cebicheria-en-presencia-de-comensales-noticia-1723345"
-  },
-  {
-    "uid": "gastronomia-003",
-    "updateDate": "2026-12-18T11:40:27.0Z",
+    "updateDate": "2026-12-19T11:06:26.0Z",
     "titleText": "Gastronomía",
     "mainText": "Gastronomía. Desde 2011, restaurantes de EE.UU. devuelven sus conchas de ostras al mar y hoy son arrecifes llenos de peces y cangrejos. Este esfuerzo no solo protege a especies juveniles de depredadores, sino que también mejora la calidad del agua al filtrar algas, beneficiando así a la biodiversidad marina en Florida.",
     "redirectionUrl": "https://larepublica.pe/ciencia/2026/12/10/desde-2011-restaurantes-de-eeuu-devuelven-sus-conchas-de-ostras-al-mar-y-hoy-son-arrecifes-llenos-de-peces-y-cangrejos-951000"
   },
   {
-    "uid": "gastronomia-004",
-    "updateDate": "2026-12-18T11:40:27.0Z",
+    "uid": "gastronomia-002",
+    "updateDate": "2026-12-19T11:06:26.0Z",
     "titleText": "Gastronomía",
-    "mainText": "Gastronomía. Giacomo Bocchio revela que le gustaría volver a ‘El gran chef: famosos’ y dice qué lo diferencia de otros cocineros: “Tengo una misión de vida”. Giacomo Bocchio podría regresar al programa como jurado, luego de no renovar su contrato durante las últimas temporadas. En medio de esta posibilidad, el chef reveló qué lo diferencia de otros reconocidos cocineros.",
-    "redirectionUrl": "https://larepublica.pe/espectaculos/2026/12/15/giacomo-bocchio-confiesa-que-le-gustaria-volver-a-el-gran-chef-famosos-y-cuenta-que-lo-diferencia-de-otros-cocineros-tengo-una-mision-de-vida-788280"
+    "mainText": "Gastronomía. Rock and Pez ya sirve almuerzos en Miraflores con cocina marina al ritmo del rock. De 12 p.m. a 4 p.m. el restaurante recibe a quienes salen a almorzar con sus compañeros de oficina. También ofrece paquetes para grupos de hasta 120 personas.",
+    "redirectionUrl": "https://rpp.pe/campanas/publirreportaje/rock-and-pez-ya-sirve-almuerzos-en-miraflores-con-cocina-marina-al-ritmo-del-rock-noticia-1723497"
+  },
+  {
+    "uid": "gastronomia-003",
+    "updateDate": "2026-12-19T11:06:26.0Z",
+    "titleText": "Gastronomía",
+    "mainText": "Gastronomía. El lado B de la crisis de la papa en pollerías peruanas: la alternativa de Tiyapuy y Corpapa. Tiyapuy, la marca de snacks de Carlos Añaños, busca elevar su producción de papas nativas prefritas congeladas. Por su parte, Corpapa explica cómo mantiene el abastecimiento a cadenas de restaurantes locales mediante una planificación de cultivos que permite ofrecer precios justos a los agricultores.",
+    "redirectionUrl": "https://gestion.pe/g-de-gestion/reportaje/pollerias-norkys-y-rockys-precio-de-la-papa-y-papas-nativas-peruanas-tiyapuy-envios-a-chile-y-alemania-noticia/"
   }
 ]
