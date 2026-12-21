@@ -1,23 +1,23 @@
 [
   {
     "uid": "gastronomia-001",
-    "updateDate": "2026-12-20T11:15:45.0Z",
+    "updateDate": "2026-12-21T13:38:07.0Z",
+    "titleText": "Gastronomía",
+    "mainText": "Gastronomía. Rafael Piqueras, entre el duelo y la pasión por su oficio: “La cocina siempre ha sido mi refugio”. Rafael Piqueras llegó a Fuego y encontró algo que, según cuenta, no había vuelto a experimentar desde una etapa de su carrera en Madrid: un equipo que cree en él, le permite crear y comparte una misma dirección. Ahora, como chef ejecutivo del restaurante, trabaja junto a Ángel Hupiu en una nueva carta que verá la luz en enero. Las carnes conservarán su protagonismo, pero compartirán espacio con…",
+    "redirectionUrl": "https://elcomercio.pe/somos/gastronomia/rafael-piqueras-entre-el-duelo-y-la-pasion-por-su-oficio-la-cocina-siempre-ha-sido-mi-refugio-noticia/"
+  },
+  {
+    "uid": "gastronomia-002",
+    "updateDate": "2026-12-21T13:38:07.0Z",
     "titleText": "Gastronomía",
     "mainText": "Gastronomía. Desde 2011, restaurantes de EE.UU. devuelven sus conchas de ostras al mar y hoy son arrecifes llenos de peces y cangrejos. Este esfuerzo no solo protege a especies juveniles de depredadores, sino que también mejora la calidad del agua al filtrar algas, beneficiando así a la biodiversidad marina en Florida.",
     "redirectionUrl": "https://larepublica.pe/ciencia/2026/12/10/desde-2011-restaurantes-de-eeuu-devuelven-sus-conchas-de-ostras-al-mar-y-hoy-son-arrecifes-llenos-de-peces-y-cangrejos-951000"
   },
   {
-    "uid": "gastronomia-002",
-    "updateDate": "2026-12-20T11:15:45.0Z",
-    "titleText": "Gastronomía",
-    "mainText": "Gastronomía. Fenómeno El Niño: B.A.P. Pisco parte al norte con 18 toneladas de arroz, agua potable y brigadas de rescate. El B.A.P. Pisco zarpó del Callao rumbo a Paita, Piura, con ayuda humanitaria y equipos de rescate ante el fenómeno El Niño. Conoce su cargamento y capacidades.",
-    "redirectionUrl": "https://elcomercio.pe/lima/fenomeno-el-nino-bap-pisco-parte-al-norte-con-18-toneladas-de-arroz-agua-potable-y-brigadas-de-rescate-ultimas-noticia/"
-  },
-  {
     "uid": "gastronomia-003",
-    "updateDate": "2026-12-20T11:15:45.0Z",
+    "updateDate": "2026-12-21T13:38:07.0Z",
     "titleText": "Gastronomía",
-    "mainText": "Gastronomía. El lado B de la crisis de la papa en pollerías peruanas: la alternativa de Tiyapuy y Corpapa. Tiyapuy, la marca de snacks de Carlos Añaños, busca elevar su producción de papas nativas prefritas congeladas. Por su parte, Corpapa explica cómo mantiene el abastecimiento a cadenas de restaurantes locales mediante una planificación de cultivos que permite ofrecer precios justos a los agricultores.",
+    "mainText": "Gastronomía. Tiyapuy y Corpapa: El lado B de la crisis de la papa en pollerías peruanas. Tiyapuy, la marca de snacks de Carlos Añaños, busca elevar su producción de papas nativas prefritas congeladas. Por su parte, Corpapa explica cómo mantiene el abastecimiento a cadenas de restaurantes locales mediante una planificación de cultivos que permite ofrecer precios justos a los agricultores.",
     "redirectionUrl": "https://gestion.pe/g-de-gestion/reportaje/pollerias-norkys-y-rockys-precio-de-la-papa-y-papas-nativas-peruanas-tiyapuy-envios-a-chile-y-alemania-noticia/"
   }
 ]
