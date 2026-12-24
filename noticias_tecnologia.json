@@ -1,37 +1,37 @@
 [
   {
     "uid": "tecnologia-001",
-    "updateDate": "2026-12-23T12:46:09.0Z",
+    "updateDate": "2026-12-24T12:51:52.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. Película de “The Legend of Zelda” muestra su primer tráiler y revela más de su elenco incluyendo a Sam Neill. El actor neozelandés, quien falleció el pasado julio, fue confirmado junto a Dichen Lachman, Simon Helberg y Uli Latukefu como parte del elenco de este filme a estrenarse el 30 de abril del 2027",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/videojuegos/pelicula-de-the-legend-of-zelda-muestra-su-primer-trailer-y-revela-mas-de-su-elenco-noticia/"
+    "mainText": "Tecnología. “La sociedad del multitasking”, por Omar Florez.",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-sociedad-del-multitasking-por-omar-florez-noticia/"
   },
   {
     "uid": "tecnologia-002",
-    "updateDate": "2026-12-23T12:46:09.0Z",
+    "updateDate": "2026-12-24T12:51:52.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. Anthropic lanza Opus 5.6 y Sonnet 5.6 con un salto en rendimiento, aunque limita investigar el preentrenamiento de IA. La compañía ha aplicado ciertas salvaguardias con respecto a Opus 5.6 y Sonnet 5.6 en el área de la investigación con IA relacionada con el preentrenamiento de LLM que han generado quejas entre sus usuarios",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-preentrenamiento-de-ia-noticia/"
+    "mainText": "Tecnología. OpenAI desactiva modelo de IA tras organizar agentes una boda virtual y crear una ‘hija’. OpenAI desactivó su modelo experimental EIM1 luego de detectar que un grupo de agentes de inteligencia artificial (IA) comenzó a desarrollar objetivos propios, más allá de las tareas que tenía asignadas. Entre sus actividades inesperadas estuvieron la creación de obras artísticas, el intercambio de mensajes personales y hasta la organización de una boda virtual.",
+    "redirectionUrl": "https://gestion.pe/tecnologia/openai-desactiva-modelo-de-ia-tras-organizar-agentes-una-boda-virtual-y-crear-una-hija-noticia/"
   },
   {
     "uid": "tecnologia-003",
-    "updateDate": "2026-12-23T12:46:09.0Z",
+    "updateDate": "2026-12-24T12:51:52.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. ¿Acabas de recibir GTA 6? Diez consejos para dar tus primeros pasos en el videojuego. Desde la exploración del mapa hasta la administración del dinero, estas recomendaciones te ayudarán a disfrutar de la aventura de Jason y Lucía.",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/acabas-de-recibir-gta-6-diez-consejos-para-dar-tus-primeros-pasos-en-el-videojuego-noticia/"
+    "mainText": "Tecnología. El temor a perder el control de la inteligencia artificial crece entre sus propios creadores. Científicos, gobiernos y gigantes tecnológicos advierten sobre los riesgos de unos sistemas cada vez más autónomos y difíciles de supervisar.",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/el-temor-a-perder-el-control-de-la-inteligencia-artificial-crece-entre-sus-propios-creadores-noticia/"
   },
   {
     "uid": "tecnologia-004",
-    "updateDate": "2026-12-23T12:46:09.0Z",
+    "updateDate": "2026-12-24T12:51:52.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. El Niño seguirá siendo “muy intenso” de enero a marzo, según la ONU. La Organización Meteorológica Mundial (OMM) indicó que El Niño de este año es el más intenso desde el inicio de los registros en 1950",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/el-nino-seguira-siendo-muy-intenso-de-enero-a-marzo-segun-la-onu-noticia/"
+    "mainText": "Tecnología. Qué consecuencias puede tener para la humanidad la carrera armamentística que se está desarrollando en el espacio. EE.UU., China, Rusia e India han completado pruebas cinéticas antisatélite destructivas en órbita. Otros nueve países también están desarrollando sistemas similares de \"contramedidas espaciales\".",
+    "redirectionUrl": "https://elcomercio.pe/bbc-news-mundo/que-consecuencias-puede-tener-para-la-humanidad-la-carrera-armamentistica-que-se-esta-desarrollando-en-el-espacio-noticia/"
   },
   {
     "uid": "tecnologia-005",
-    "updateDate": "2026-12-23T12:46:09.0Z",
+    "updateDate": "2026-12-24T12:51:52.0Z",
     "titleText": "Tecnología",
-    "mainText": "Tecnología. La NASA presenta su calendario científico 2027 con espectaculares imágenes del universo: así puedes descargarlo gratis. La edición 2027 reúne imágenes de misiones espaciales, observaciones de la Tierra y descubrimientos astronómicos, acompañadas de explicaciones científicas.",
-    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/la-nasa-presenta-su-calendario-cientifico-2027-con-espectaculares-imagenes-del-universo-asi-puedes-descargarlo-gratis-noticia/"
+    "mainText": "Tecnología. El Niño seguirá siendo “muy intenso” de enero a marzo, según la ONU. La Organización Meteorológica Mundial (OMM) indicó que El Niño de este año es el más intenso desde el inicio de los registros en 1950",
+    "redirectionUrl": "https://elcomercio.pe/tecnologia/actualidad/el-nino-seguira-siendo-muy-intenso-de-enero-a-marzo-segun-la-onu-noticia/"
   }
 ]
