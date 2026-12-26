@@ -1,37 +1,37 @@
 [
   {
     "uid": "economia-001",
-    "updateDate": "2026-12-25T12:42:42.0Z",
+    "updateDate": "2026-12-26T11:59:21.0Z",
     "titleText": "Economía",
-    "mainText": "Economía. Precio del dólar en Perú hoy, viernes 25 de diciembre: cuál es el tipo de cambio del día. Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 25 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-    "redirectionUrl": "https://elcomercio.pe/economia/mercados/precio-del-dolar-peru-hoy-viernes-25-de-diciembre-tipo-de-cambio-compra-y-venta-segun-el-bcrp-comprar-y-venta-sbs-cotizacion-lbposting-noticia/"
+    "mainText": "Economía. Maltratado, pero con cariño. “Esta será mi última columna mensual en El Comercio, aunque no necesariamente la última. Mi propósito era no aburrirlos; ustedes dirán si lo cumplí”, escribe Paul Thorndike, CEO DE VML Perú y Miembro de EsHoy.",
+    "redirectionUrl": "https://elcomercio.pe/economia/opinion/maltratado-pero-con-carino-por-paul-thorndike-opinion-eshoy-noticia/"
   },
   {
     "uid": "economia-002",
-    "updateDate": "2026-12-25T12:42:42.0Z",
+    "updateDate": "2026-12-26T11:59:21.0Z",
     "titleText": "Economía",
-    "mainText": "Economía. Honor abrirá cuatro tiendas en Perú en 2027: las ciudades en la mira y su Alpha Store. Honor cerró el 2026 con 23 tiendas en el Perú, tras abrir ocho en el año, y ya alista cuatro más para el 2027, incluida su Alpha Store. ¿En qué ciudades ve potencial para crecer?",
-    "redirectionUrl": "https://gestion.pe/economia/empresas/honor-ya-tiene-23-tiendas-en-peru-y-va-por-mas-el-formato-que-alista-para-el-2027-noticia/"
+    "mainText": "Economía. Chazki ante El Niño: el plan B que ya activó para no frenar sus envíos en Perú. Chazki creció más de 30% en el Perú en el 2026 y apunta a operar en 100 ciudades de la región en el 2027. Su CEO, Gonzalo Begazo, cuenta cómo se prepara ante El Niño y por qué se postergó la llegada de sus lockers al país.",
+    "redirectionUrl": "https://gestion.pe/economia/chazki-se-adelanta-a-el-nino-su-plan-b-logistico-en-peru-y-sus-metas-para-el-2027-noticia/"
   },
   {
     "uid": "economia-003",
-    "updateDate": "2026-12-25T12:42:42.0Z",
+    "updateDate": "2026-12-26T11:59:21.0Z",
+    "titleText": "Economía",
+    "mainText": "Economía. Precio del dólar hoy en Perú, sábado 26 de diciembre: revisa el tipo de cambio en bancos y casas de cambio. La cotización fue reportada por las principales casas de cambio de Lima, que informaron los valores de compra y venta de la moneda estadounidense.",
+    "redirectionUrl": "https://larepublica.pe/economia/precio-del-dolar/2026/12/26/precio-del-dolar-hoy-en-peru-sabado-26-de-diciembre-revisa-el-tipo-de-cambio-en-bancos-y-casas-de-cambio-1831925"
+  },
+  {
+    "uid": "economia-004",
+    "updateDate": "2026-12-26T11:59:21.0Z",
     "titleText": "Economía",
     "mainText": "Economía. Precio del dólar Perú y tipo de cambio hoy 25 de diciembre del 2026. En Perú, el tipo de cambio para hoy viernes 25 de diciembre es de S/3.48 según el Banco Central de Reserva Del Perú.",
     "redirectionUrl": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-25-de-diciembre-del-2026-noticia-1724332"
   },
   {
-    "uid": "economia-004",
-    "updateDate": "2026-12-25T12:42:42.0Z",
-    "titleText": "Economía",
-    "mainText": "Economía. Precio del dólar hoy en Perú, viernes 25 de diciembre: revisa el tipo de cambio en bancos y casas de cambio. La cotización fue reportada por las principales casas de cambio de Lima, que informaron los valores de compra y venta de la moneda estadounidense.",
-    "redirectionUrl": "https://larepublica.pe/economia/precio-del-dolar/2026/12/25/precio-del-dolar-hoy-en-peru-viernes-25-de-diciembre-revisa-el-tipo-de-cambio-en-bancos-y-casas-de-cambio-692808"
-  },
-  {
     "uid": "economia-005",
-    "updateDate": "2026-12-25T12:42:42.0Z",
+    "updateDate": "2026-12-26T11:59:21.0Z",
     "titleText": "Economía",
-    "mainText": "Economía. Ola de calor: ¿cuánto más pagarás de luz este verano?. Estima cuánto más pagarás de luz por usar ventiladores, aire acondicionado y otros equipos este verano. Calculadora con tarifas de Luz del Sur y Pluz.",
-    "redirectionUrl": "https://elcomercio.pe/economia/la-cuenta-del-calor-calculadora-consumo-electrico-recibo-luz-verano-especdis-noticia/"
+    "mainText": "Economía. Pokémon: marcas y coleccionistas caen en la fiebre de atraparlos a todos. Con ingresos globales que superan los US$150.700 millones, Pokémon amplía su presencia en distintas categorías de consumo y atrae a marcas y coleccionistas. En el Perú, sus colaboraciones comerciales y el mercado de cartas revelan nuevas oportunidades de negocio.",
+    "redirectionUrl": "https://elcomercio.pe/economia/dia-1/pokemon-marcas-y-coleccionistas-caen-en-la-fiebre-de-atraparlos-a-todos-noticia/"
   }
 ]
