@@ -1,37 +1,37 @@
 [
   {
     "uid": "politica-001",
-    "updateDate": "2026-12-26T11:59:21.0Z",
+    "updateDate": "2026-12-27T12:12:17.0Z",
     "titleText": "Política",
-    "mainText": "Política. Una finca en medio de la nada: La historia de los mineros ilegales colombianos que crearon un pueblo en el río Nanay. Desde hace unos meses, un grupo de colombianos y peruanos ha empezado a construir un pueblo minero ilegal en el río Nanay, dentro del Área de Conservación Regional Alto Nanay–Pintuyacu–Chambira (ACR). Esta zona protegida fue creada hace 15 años para conservar los bosques sobre arena blanca, especies animales vulnerables y las comunidades ikitu.",
+    "mainText": "Política. Una finca en medio de la nada: la historia de los mineros ilegales colombianos que crearon un pueblo en el río Nanay. Desde hace unos meses, un grupo de colombianos y peruanos ha empezado a construir un pueblo minero ilegal en el río Nanay, dentro del Área de Conservación Regional Alto Nanay–Pintuyacu–Chambira (ACR). Esta zona protegida fue creada hace 15 años para conservar los bosques sobre arena blanca, especies animales vulnerables y las comunidades ikitu.",
     "redirectionUrl": "https://elcomercio.pe/politica/actualidad/una-finca-en-medio-de-la-nada-la-historia-de-los-mineros-ilegales-colombianos-que-crearon-un-pueblo-en-el-rio-nanay-noticia/"
   },
   {
     "uid": "politica-002",
-    "updateDate": "2026-12-26T11:59:21.0Z",
+    "updateDate": "2026-12-27T12:12:17.0Z",
     "titleText": "Política",
-    "mainText": "Política. Jorge Nieto sobre pedido de prisión en su contra: \"Llevan investigando casi 8 años. No han encontrado un centavo\". El exministro sostuvo que sus operaciones con propiedades fueron bancarizadas y documentadas. La Fiscalía lo acusa de presunto ocultamiento y tenencia de 120.000 dólares, vinculados a asesorías políticas para la exalcaldesa de Lima. Nieto niega haber recibido pagos.",
-    "redirectionUrl": "https://larepublica.pe/politica/2026/12/25/jorge-nieto-sobre-pedido-de-prision-en-su-contra-llevan-investigando-casi-8-anos-no-han-encontrado-un-centavo-hnews-2121525"
+    "mainText": "Política. Carlos Infante: “La matanza de Uchuraccay es un golpe terrible a la memoria de los periodistas”. El periodista Carlos Infante, entre la memoria personal y la memoria histórica, nos ofrece en \"Dame tu cámara carajo\" una nueva versión sobre lo que pudo haber sucedido en la matanza de Uchuraccay, en la que murieron 10 personas, entre ellas su padre, el periodista Octavio Infante.",
+    "redirectionUrl": "https://larepublica.pe/politica/2026/08/15/carlos-infante-la-matanza-de-uchuraccay-es-un-golpe-terrible-a-la-memoria-de-los-periodistas-hnews-1405080"
   },
   {
     "uid": "politica-003",
-    "updateDate": "2026-12-26T11:59:21.0Z",
+    "updateDate": "2026-12-27T12:12:17.0Z",
+    "titleText": "Política",
+    "mainText": "Política. Fiscalía pide 10 años y 4 meses de cárcel para Jorge Nieto por caso vinculado a Susana Villarán. La Segunda Fiscalía Supraprovincial pide la pena efectiva por el presunto ocultamiento de 120 000 dólares de la constructora OAS vinculados a asesorías políticas.",
+    "redirectionUrl": "https://rpp.pe/politica/judiciales/jorge-nieto-fiscalia-pide-10-anos-y-4-meses-por-lavado-de-activos-noticia-1724179"
+  },
+  {
+    "uid": "politica-004",
+    "updateDate": "2026-12-27T12:12:17.0Z",
     "titleText": "Política",
     "mainText": "Política. Tribunal Constitucional declara infundada demanda contra ley de amnistía, ¿qué significa?. Tribunal Constitucional declara infundada demanda contra ley de amnistía, presentada por la Defensoría del Pueblo.",
     "redirectionUrl": "https://gestion.pe/peru/politica/tribunal-constitucional-declara-infundada-demanda-contra-ley-de-amnistia-que-significa-noticia/"
   },
   {
-    "uid": "politica-004",
-    "updateDate": "2026-12-26T11:59:21.0Z",
-    "titleText": "Política",
-    "mainText": "Política. Ejecutivo aprobó el viaje de Luis Galarreta a EE.UU. para participar en cena de líderes del Escudo de las Américas. El ministro de Defensa, Rafael Belaunde, asumirá temporalmente el despacho de la PCM durante la ausencia de Galarreta Velarde.",
-    "redirectionUrl": "https://rpp.pe/politica/gobierno/ejecutivo-aprobo-el-viaje-de-luis-galarreta-a-eeuu-para-participar-en-cena-de-lideres-del-escudo-de-las-americas-noticia-1724369"
-  },
-  {
     "uid": "politica-005",
-    "updateDate": "2026-12-26T11:59:21.0Z",
+    "updateDate": "2026-12-27T12:12:17.0Z",
     "titleText": "Política",
-    "mainText": "Política. Congreso bicameral 2027: La recomposición del TC, la reconfiguración del bloque opositor y otros temas claves tras el receso parlamentario. El Parlamento también deberá elegir a nuevas mesas directivas, donde el control del Congreso pasa a manos de Diputados. Además toca ver si el bloque opositor logra reconfigurarse en medio de pugnas internas.",
-    "redirectionUrl": "https://elcomercio.pe/politica/congreso-bicameral-2027-la-recomposicion-del-tc-la-reconfiguracion-del-bloque-opositor-y-otros-temas-claves-tras-el-receso-parlamentario-senado-diputados-noticia/"
+    "mainText": "Política. El Niño y la ‘China’, una crónica de Fernando Vivas sobre el fenómeno climático y el gobierno. “Tan dividido está el año que el mismo partido que nos gobierna, Fuerza Popular, se la pasó el primer semestre ayudando a horadar el Estado con una farra fiscal legislativa; el segundo semestre, reparando sus efectos”.",
+    "redirectionUrl": "https://elcomercio.pe/politica/el-nino-y-la-china-una-cronica-de-fernando-vivas-sobre-el-fenomeno-climatico-y-el-gobierno-noticia/"
   }
 ]
